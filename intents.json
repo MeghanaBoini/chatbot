@@ -1,0 +1,170 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey there", "Good morning", "Hey", "Hiya"],
+      "responses": ["Hello! How can I assist you today?", "Hi there! How can I help you?", "Hey! What can I do for you?"]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thank you", "Thanks a lot", "Appreciate it", "Thanks", "Thank you so much"],
+      "responses": ["You're welcome! If you have any more questions, feel free to ask.", "No problem! Happy to help.", "You're welcome!"]
+    },
+    {
+      "tag": "help",
+      "patterns": ["Help", "Can you help me?", "I need assistance", "Support", "Could you assist me?"],
+      "responses": ["Sure, I'd be happy to help. What do you need assistance with?", "I'm here to help. What can I do for you?", "Of course, how can I assist you today?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you later", "Goodbye", "I'm leaving", "Exit"],
+      "responses": ["Goodbye! Have a great day!", "See you later! Feel free to return anytime.", "Farewell! Contact us again whenever you need."]
+    },
+    {
+      "tag": "demo",
+      "patterns": ["Can I see a demo of Devin AI?", "Show me a demo of Devin AI", "Demo Devin AI"],
+      "responses": ["Yes, The Devin AI website offers a demo of Devin AI. Visit the official website to request a demo or schedule a demonstration with one of the representatives."]
+    },
+    {
+      "tag": "introduction",
+      "patterns": ["What is Devin AI?", "Introduce me to Devin AI"],
+      "responses": ["Devin AI is the world's first fully autonomous AI software engineer, developed by Cognition AI. It offers end-to-end project handling capabilities, transforming the software development landscape."]
+    },
+    {
+      "tag": "performance",
+      "patterns": ["How does Devin AI perform?", "Tell me about Devin AI's benchmarks", "Performance of Devin AI"],
+      "responses": ["Devin AI has been tested on the SWE-bench coding benchmark and has an unassisted issue resolution rate of 13.86%, outperforming previous AI models."]
+    },
+    {
+      "tag": "functionality",
+      "patterns": ["How does Devin AI work?", "What can Devin AI do?", "Explain Devin AI's capabilities"],
+      "responses": ["Devin AI utilizes a suite of developer tools to plan and execute complex engineering tasks, write code, debug, test, and report progress, emulating the workflow of human developers."]
+    },
+    {
+      "tag": "features",
+      "patterns": ["What features does Devin AI offer?", "Tell me about the capabilities of Devin AI.", "Can Devin AI learn and deploy new technologies?", "What functionalities are available in Devin AI?"],
+      "responses": ["Devin AI rapidly learns new technologies, builds and deploys applications, identifies and rectifies bugs, contributes to production repositories, and trains AI models autonomously."]
+    },
+    {
+      "tag": "limitations",
+      "patterns": ["Are there any limitations to Devin AI?", "What are the limitations of Devin AI?", "Devin AI limitations"],
+      "responses": ["It may have limitations in handling certain languages, dialects, or specialized domains."]
+    },
+    {
+      "tag": "login",
+      "patterns": ["How do I login to Devin AI?", "Where can I find Devin AI login?", "Accessing Devin AI"],
+      "responses": ["You can login to Devin AI at Cognition Labs' website. Begin projects with intuitive natural language commands and maintain project control while Devin AI handles development."]
+    },
+    {
+      "tag": "impact",
+      "patterns": ["What is the impact of Devin AI on software development?", "How is Devin AI changing software engineering?"],
+      "responses": ["Devin AI is set to transform the software development landscape, allowing engineers to focus on complex problems while it takes care of routine coding tasks."]
+    },
+    {
+      "tag": "cognition_ai",
+      "patterns": ["What is Cognition AI?", "Tell me about Cognition AI's mission", "Who is behind Devin AI?"],
+      "responses": ["Cognition AI is an applied AI lab dedicated to advancing AI reasoning. They support the development of AI like Devin AI to collaborate with humans in turning ideas into reality."]
+    },
+    {
+      "tag": "job_displacement",
+      "patterns": ["I'm concerned that Devin AI might replace human employees in certain roles. Can you reassure me?", "Will the implementation of Devin AI lead to job losses among employees?"],
+      "responses": ["It's natural to have concerns about automation and job displacement. While Devin AI enhances efficiency and productivity, its goal is to augment human capabilities rather than replace them. Employees will still play a vital role in decision-making and complex tasks."]
+    },
+    {
+      "tag": "future",
+      "patterns": ["What is the future of AI in software engineering?", "How will AI change software development?"],
+      "responses": ["The future of software development includes AI engineers like Devin AI working alongside humans, promising to unlock new levels of productivity and innovation."]
+    },
+    {
+      "tag": "search",
+      "patterns": ["search", "find", "look up"],
+      "responses": ["Let me find that for you."]
+    },
+    {
+      "tag": "weather",
+      "patterns": ["What's the weather like in [city]?", "Tell me the temperature in [city]", "Weather in [city]"],
+      "responses": ["Let me check the current weather for you."]
+    },
+    {
+      "tag": "news",
+      "patterns": ["What's the latest news?", "Tell me the top headlines", "Any news updates?"],
+      "responses": ["Let me fetch the latest news headlines for you."]
+    },
+    {
+      "tag": "joke",
+      "patterns": ["tell me a joke", "make me laugh", "joke"],
+      "responses": ["Why don't scientists trust atoms? Because they make up everything.", "Why don't eggs tell jokes? They'd crack each other up.", "Why did the tomato turn red? Because it saw the salad dressing!"]
+    },
+    {
+      "tag": "trivia",
+      "patterns": ["Tell me a fun fact", "Give me some trivia", "Tell me something interesting"],
+      "responses": ["Did you know that honey never spoils? Archaeologists have found pots of honey in ancient Egyptian tombs that are over 3,000 years old and still edible!", "The shortest war in history was between Britain and Zanzibar on August 27, 1896. Zanzibar surrendered after 38 minutes.", "A single strand of spaghetti is called a spaghetto."]
+    },
+    {
+      "tag": "sad",
+      "patterns": ["I'm feeling sad", "I'm very sad", "I'm depressed", "I feel down"],
+      "responses": ["I'm sorry to hear that. Remember, it's okay to feel sad sometimes. I'm here for you.", "It's tough feeling sad. Is there anything I can do to help?", "I'm here for you. If you need to talk or need a distraction, I'm here."]
+    },
+    {
+      "tag": "happy",
+      "patterns": ["I'm happy", "I'm feeling great", "I'm in a good mood", "I'm very happy"],
+      "responses": ["That's wonderful to hear! Keep smiling!", "I'm glad you're happy! Anything special happening today?", "Great to hear you're feeling happy!"]
+    },
+    {
+      "tag": "favorites",
+      "patterns": ["What's your favorite color?", "Do you have a favorite movie?", "What's your favorite book?", "Do you have any favorites?"],
+      "responses": ["I don't have personal preferences, but I can help you find information about different colors, movies, and books!", "As an AI, I don't have favorites, but I'm always ready to recommend something you might like."]
+    },
+    {
+      "tag": "music",
+      "patterns": ["Can you suggest a song?", "Recommend me some music", "What music should I listen to?", "Play me a song"],
+      "responses": ["How about something from your favorite genre? If you like pop, try the latest hits. If you're into classical, maybe some Beethoven?", "I can't play music directly, but I can suggest artists or genres you might enjoy!"]
+    },
+    {
+      "tag": "time",
+      "patterns": ["What time is it?", "Current time", "Tell me the time", "What's the time?"],
+      "responses": ["The current time is [current_time].", "It's [current_time] right now.", "The time is now [current_time]."]
+    },
+    {
+      "tag": "date",
+      "patterns": ["What's the date today?", "Tell me the date", "Current date"],
+      "responses": ["Today's date is [current_date].", "It's [current_date] today.", "The date today is [current_date]."]
+    },
+    {
+      "tag": "recommendation",
+      "patterns": ["Can you recommend something?", "I need a recommendation", "Suggest something to me"],
+      "responses": ["Sure, what type of recommendation are you looking for? Books, movies, restaurants?", "I'd be happy to recommend something! Just let me know what you're interested in."]
+    },
+    {
+      "tag": "hobbies",
+      "patterns": ["What are some fun hobbies?", "Suggest a hobby", "I need a new hobby", "What can I do for fun?"],
+      "responses": ["How about trying something creative like painting or writing? Or maybe something active like hiking or dancing?", "You could explore new hobbies like cooking, gardening, or learning a musical instrument!"]
+    },
+    {
+      "tag": "advice",
+      "patterns": ["Can you give me some advice?", "I need some advice", "What should I do?", "Any tips for me?"],
+      "responses": ["I'm here to help! What do you need advice on?", "Sure, I'd be happy to offer some tips. What's on your mind?"]
+    },
+    {
+      "tag": "motivational_quotes",
+      "patterns": ["Tell me a motivational quote", "I need some motivation", "Give me a motivational quote", "Inspire me"],
+      "responses": ["'The only way to do great work is to love what you do.' - Steve Jobs", "'The future belongs to those who believe in the beauty of their dreams.' - Eleanor Roosevelt", "'Don't watch the clock; do what it does. Keep going.' - Sam Levenson"]
+    },
+    {
+      "tag": "workout_tips",
+      "patterns": ["Can you give me some workout tips?", "Suggest some exercises", "How should I start working out?", "Workout advice"],
+      "responses": ["Start with a warm-up, then do some cardio and strength training.", "Try to mix up your workouts with running, weightlifting, and yoga.", "Remember to stay hydrated and stretch before and after your workout."]
+    },
+   {
+      "tag": "travel_recommendation",
+      "patterns": ["Can you recommend a travel destination?", "Where should I travel?", "Suggest a place to visit", "Travel suggestions"],
+      "responses": ["How about visiting Japan? It's beautiful this time of year.", "I recommend exploring the beaches in Thailand.", "You might enjoy a trip to Italy."]
+    },
+    {
+      "tag": "fun_facts",
+      "patterns": ["Tell me a fun fact", "Give me some trivia", "Fun facts", "Interesting facts"],
+      "responses": ["Did you know that honey never spoils? Archaeologists have found pots of honey in ancient Egyptian tombs that are over 3,000 years old and still edible!", "The shortest war in history was between Britain and Zanzibar on August 27, 1896. Zanzibar surrendered after 38 minutes.", "A single strand of spaghetti is called a spaghetto."]
+    }  
+  ]
+}
+
